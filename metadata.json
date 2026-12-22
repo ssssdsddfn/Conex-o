@@ -1,0 +1,6 @@
+{
+  "name": "CONEXÃO",
+  "description": "Uma juventude. Uma fé. Uma conexão. — Rede social cristã da juventude.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
